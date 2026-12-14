@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerCompass - Career Guidance & Information Portal</title>
+  <meta name="description" content="Explore careers, take a quick quiz and find resources to plan your future.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧭</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Header is added automatically by js/main.js -->
+
+  <section class="hero">
+    <div class="container">
+      <h1>Find the career that fits you</h1>
+      <p>Explore careers, discover the skills you need, and take a short quiz to see which paths match your interests.</p>
+      <a href="quiz.html" class="btn light">Take the Career Quiz</a>
+      <a href="careers.html" class="btn secondary">Explore Careers</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><strong id="statCareers">0</strong><span>Careers covered</span></div>
+      <div class="stat"><strong id="statCats">0</strong><span>Fields</span></div>
+      <div class="stat"><strong>6</strong><span>Quiz questions</span></div>
+      <div class="stat"><strong>100%</strong><span>Free to use</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">How it works</h2>
+      <p class="section-sub">Three simple steps to move from confused to confident.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🧭</div>
+          <h3>1. Discover yourself</h3>
+          <p>Take the quick interest quiz to see which careers match what you enjoy.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔍</div>
+          <h3>2. Explore careers</h3>
+          <p>Read about skills, education, growth and typical career paths.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🚀</div>
+          <h3>3. Take action</h3>
+          <p>Use free courses, CV tips and planning resources to take your next step.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+    <div class="container">
+      <h2 class="section-title">Popular careers</h2>
+      <p class="section-sub">A few paths students and professionals ask about most.</p>
+      <div class="grid" id="featured"></div>
+      <p style="margin-top:24px"><a class="btn secondary" href="careers.html">See all careers</a></p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2 class="section-title">Not sure where to start?</h2>
+      <p>The quiz takes about two minutes and gives you five career ideas to explore.</p>
+      <a href="quiz.html" class="btn">Start the quiz</a>
+    </div>
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Home page only: stats and featured careers (loaded from the API)
+    initApp().then(() => {
+      document.getElementById("statCareers").textContent = CAREERS.length;
+      document.getElementById("statCats").textContent = new Set(CAREERS.map(c => c.category)).size;
+      document.getElementById("featured").innerHTML = CAREERS.slice(0, 6).map(careerCardHTML).join("");
+    }).catch(err => showLoadError(document.getElementById("featured"), err));
+  </script>
+</body>
+</html>

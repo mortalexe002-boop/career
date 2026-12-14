@@ -1,0 +1,419 @@
+[
+  {
+    "id": "software-developer",
+    "title": "Software Developer",
+    "category": "Technology",
+    "icon": "💻",
+    "summary": "Design, build and maintain software, websites and apps.",
+    "skills": [
+      "Programming",
+      "Problem solving",
+      "Teamwork",
+      "Version control (Git)"
+    ],
+    "education": "Bachelor's in Computer Science or related field, or a strong portfolio from bootcamps/self-study.",
+    "salary": "Medium to High",
+    "growth": "Very High",
+    "path": [
+      "Learn a language (Python / JavaScript)",
+      "Build 3-5 projects",
+      "Internship or open-source work",
+      "Junior Developer",
+      "Senior Developer / Tech Lead"
+    ],
+    "interests": [
+      "tech",
+      "logic",
+      "build"
+    ]
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "category": "Technology",
+    "icon": "📊",
+    "summary": "Use statistics and machine learning to turn data into decisions.",
+    "skills": [
+      "Statistics",
+      "Python / R",
+      "SQL",
+      "Data storytelling"
+    ],
+    "education": "Bachelor's or Master's in Statistics, Maths, Computer Science or similar.",
+    "salary": "High",
+    "growth": "Very High",
+    "path": [
+      "Maths and statistics basics",
+      "Python + SQL",
+      "Analysis projects",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "interests": [
+      "tech",
+      "logic",
+      "science"
+    ]
+  },
+  {
+    "id": "cyber-security",
+    "title": "Cybersecurity Analyst",
+    "category": "Technology",
+    "icon": "🛡️",
+    "summary": "Protect systems and data from attacks and breaches.",
+    "skills": [
+      "Networking",
+      "Risk analysis",
+      "Linux",
+      "Attention to detail"
+    ],
+    "education": "Bachelor's in IT / Computer Science; certifications such as Security+ help.",
+    "salary": "High",
+    "growth": "Very High",
+    "path": [
+      "Networking basics",
+      "Security fundamentals",
+      "Certification",
+      "SOC Analyst",
+      "Security Engineer"
+    ],
+    "interests": [
+      "tech",
+      "logic",
+      "help"
+    ]
+  },
+  {
+    "id": "doctor",
+    "title": "Doctor (Physician)",
+    "category": "Healthcare",
+    "icon": "🩺",
+    "summary": "Diagnose and treat illness and promote public health.",
+    "skills": [
+      "Empathy",
+      "Biology",
+      "Decision making under pressure",
+      "Communication"
+    ],
+    "education": "Medical degree (MBBS / MD or equivalent), followed by residency and licensing.",
+    "salary": "High",
+    "growth": "High",
+    "path": [
+      "Strong science background",
+      "Entrance exams",
+      "Medical school",
+      "Internship / residency",
+      "Specialisation"
+    ],
+    "interests": [
+      "help",
+      "science",
+      "people"
+    ]
+  },
+  {
+    "id": "nurse",
+    "title": "Nurse",
+    "category": "Healthcare",
+    "icon": "💉",
+    "summary": "Provide patient care and support medical teams.",
+    "skills": [
+      "Compassion",
+      "Clinical skills",
+      "Teamwork",
+      "Stamina"
+    ],
+    "education": "Diploma or Bachelor's in Nursing, plus a licence to practise.",
+    "salary": "Medium",
+    "growth": "High",
+    "path": [
+      "Nursing programme",
+      "Licensing exam",
+      "Hospital placement",
+      "Registered Nurse",
+      "Specialist / Nurse Manager"
+    ],
+    "interests": [
+      "help",
+      "people"
+    ]
+  },
+  {
+    "id": "accountant",
+    "title": "Accountant / Financial Analyst",
+    "category": "Business",
+    "icon": "🧮",
+    "summary": "Manage financial records, taxes, budgets and investments.",
+    "skills": [
+      "Accuracy",
+      "Excel",
+      "Analytical thinking",
+      "Ethics"
+    ],
+    "education": "Bachelor's in Accounting, Commerce or Finance; professional certifications (CA / CPA / CFA).",
+    "salary": "Medium to High",
+    "growth": "Medium",
+    "path": [
+      "Commerce / finance degree",
+      "Internship",
+      "Professional exam",
+      "Junior Accountant",
+      "Finance Manager / CFO"
+    ],
+    "interests": [
+      "logic",
+      "business",
+      "organize"
+    ]
+  },
+  {
+    "id": "marketing-manager",
+    "title": "Marketing Manager",
+    "category": "Business",
+    "icon": "📣",
+    "summary": "Plan campaigns that help products and brands reach people.",
+    "skills": [
+      "Creativity",
+      "Analytics",
+      "Writing",
+      "Communication"
+    ],
+    "education": "Bachelor's in Marketing, Business or Communications.",
+    "salary": "Medium to High",
+    "growth": "High",
+    "path": [
+      "Learn digital marketing basics",
+      "Internship",
+      "Marketing Executive",
+      "Marketing Manager",
+      "Head of Marketing"
+    ],
+    "interests": [
+      "people",
+      "create",
+      "business"
+    ]
+  },
+  {
+    "id": "entrepreneur",
+    "title": "Entrepreneur / Founder",
+    "category": "Business",
+    "icon": "🚀",
+    "summary": "Start and grow your own business from an idea.",
+    "skills": [
+      "Leadership",
+      "Risk management",
+      "Sales",
+      "Resilience"
+    ],
+    "education": "No fixed route. Business, finance or domain expertise helps.",
+    "salary": "Varies widely",
+    "growth": "Varies",
+    "path": [
+      "Spot a real problem",
+      "Validate the idea",
+      "Build an MVP",
+      "First customers",
+      "Scale the team"
+    ],
+    "interests": [
+      "business",
+      "lead",
+      "create"
+    ]
+  },
+  {
+    "id": "graphic-designer",
+    "title": "UI/UX / Graphic Designer",
+    "category": "Creative",
+    "icon": "🎨",
+    "summary": "Create visual designs and user experiences people enjoy.",
+    "skills": [
+      "Visual design",
+      "Figma / Adobe tools",
+      "User research",
+      "Empathy"
+    ],
+    "education": "Degree or diploma in Design, or a strong portfolio.",
+    "salary": "Medium",
+    "growth": "High",
+    "path": [
+      "Design principles",
+      "Learn Figma",
+      "Portfolio of 4-6 projects",
+      "Junior Designer",
+      "Senior / Lead Designer"
+    ],
+    "interests": [
+      "create",
+      "tech",
+      "people"
+    ]
+  },
+  {
+    "id": "content-creator",
+    "title": "Writer / Content Creator",
+    "category": "Creative",
+    "icon": "✍️",
+    "summary": "Write, film or produce content for audiences and brands.",
+    "skills": [
+      "Writing",
+      "Storytelling",
+      "SEO basics",
+      "Consistency"
+    ],
+    "education": "No strict requirement; degrees in Journalism, English or Media help.",
+    "salary": "Low to Medium",
+    "growth": "Medium",
+    "path": [
+      "Pick a niche",
+      "Publish regularly",
+      "Build an audience",
+      "Freelance / brand work",
+      "Editor / Creative Director"
+    ],
+    "interests": [
+      "create",
+      "people"
+    ]
+  },
+  {
+    "id": "civil-engineer",
+    "title": "Civil Engineer",
+    "category": "Engineering",
+    "icon": "🏗️",
+    "summary": "Plan and oversee roads, bridges, buildings and water systems.",
+    "skills": [
+      "Maths",
+      "CAD software",
+      "Project management",
+      "Safety awareness"
+    ],
+    "education": "Bachelor's in Civil Engineering; professional licence for senior roles.",
+    "salary": "Medium to High",
+    "growth": "Medium",
+    "path": [
+      "Engineering degree",
+      "Site internship",
+      "Junior Engineer",
+      "Licensed Engineer",
+      "Project Manager"
+    ],
+    "interests": [
+      "build",
+      "logic",
+      "organize"
+    ]
+  },
+  {
+    "id": "mechanical-engineer",
+    "title": "Mechanical / Electrical Engineer",
+    "category": "Engineering",
+    "icon": "⚙️",
+    "summary": "Design machines, vehicles, circuits and power systems.",
+    "skills": [
+      "Physics",
+      "CAD / simulation",
+      "Problem solving",
+      "Teamwork"
+    ],
+    "education": "Bachelor's in Mechanical or Electrical Engineering.",
+    "salary": "Medium to High",
+    "growth": "Medium to High",
+    "path": [
+      "Engineering degree",
+      "Lab / workshop projects",
+      "Internship",
+      "Design Engineer",
+      "Senior Engineer / Manager"
+    ],
+    "interests": [
+      "build",
+      "logic",
+      "tech"
+    ]
+  },
+  {
+    "id": "teacher",
+    "title": "Teacher / Lecturer",
+    "category": "Education",
+    "icon": "📚",
+    "summary": "Guide students and shape the next generation of learners.",
+    "skills": [
+      "Communication",
+      "Patience",
+      "Subject expertise",
+      "Lesson planning"
+    ],
+    "education": "Bachelor's degree in your subject plus a teaching qualification.",
+    "salary": "Low to Medium",
+    "growth": "Medium",
+    "path": [
+      "Subject degree",
+      "Teaching qualification",
+      "Classroom experience",
+      "Senior Teacher",
+      "Head of Department / Principal"
+    ],
+    "interests": [
+      "help",
+      "people",
+      "lead"
+    ]
+  },
+  {
+    "id": "research-scientist",
+    "title": "Research Scientist",
+    "category": "Science",
+    "icon": "🔬",
+    "summary": "Investigate questions in physics, chemistry, biology or beyond.",
+    "skills": [
+      "Curiosity",
+      "Experiment design",
+      "Data analysis",
+      "Academic writing"
+    ],
+    "education": "Bachelor's, then Master's or PhD in your chosen science.",
+    "salary": "Medium",
+    "growth": "Medium",
+    "path": [
+      "Strong science degree",
+      "Research internship",
+      "Master's / PhD",
+      "Postdoc / Industry R&D",
+      "Principal Investigator"
+    ],
+    "interests": [
+      "science",
+      "logic"
+    ]
+  },
+  {
+    "id": "lawyer",
+    "title": "Lawyer",
+    "category": "Law",
+    "icon": "⚖️",
+    "summary": "Advise clients, argue cases and interpret the law.",
+    "skills": [
+      "Reasoning",
+      "Public speaking",
+      "Research",
+      "Ethics"
+    ],
+    "education": "Law degree and bar / licensing examination.",
+    "salary": "Medium to High",
+    "growth": "Medium",
+    "path": [
+      "Law degree",
+      "Internships with firms / courts",
+      "Bar exam",
+      "Junior Associate",
+      "Partner / Judge"
+    ],
+    "interests": [
+      "people",
+      "logic",
+      "lead"
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - CareerCompass</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧭</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>My Profile</h1>
+      <p>Your account details and settings.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="profile-grid">
+
+        <div class="form">
+          <div class="profile-head">
+            <div class="avatar" id="avatar">?</div>
+            <div>
+              <h2 id="pName">Username</h2>
+              <p class="hint">Usernames are letters only and cannot be changed.</p>
+            </div>
+          </div>
+          <div class="info-row"><span>Email</span><span id="pEmail"></span></div>
+          <div class="info-row"><span>Member since</span><span id="pSince"></span></div>
+          <div class="info-row"><span>Saved careers</span><span><a href="saved.html" id="pSaved">0</a></span></div>
+          <button class="btn danger" id="deleteBtn" type="button" style="margin-top:22px">Delete my account</button>
+        </div>
+
+        <form class="form" id="emailForm" novalidate>
+          <h2>Change email</h2>
+          <label for="newEmail">New email</label>
+          <input type="email" id="newEmail" autocomplete="email" required>
+          <div class="field-error" id="newEmailErr"></div>
+          <button class="btn" type="submit">Update email</button>
+          <div class="notice" id="emailNote"></div>
+        </form>
+
+        <form class="form" id="passForm" novalidate>
+          <h2>Change password</h2>
+          <label for="curPass">Current password</label>
+          <input type="password" id="curPass" autocomplete="current-password" required>
+          <div class="field-error" id="curPassErr"></div>
+
+          <label for="newPass">New password</label>
+          <input type="password" id="newPass" autocomplete="new-password" required>
+          <div class="hint">At least 8 characters, with a letter and a number.</div>
+          <div class="field-error" id="newPassErr"></div>
+
+          <label for="newPass2">Confirm new password</label>
+          <input type="password" id="newPass2" autocomplete="new-password" required>
+          <div class="field-error" id="newPass2Err"></div>
+
+          <button class="btn" type="submit">Update password</button>
+          <div class="notice" id="passNote"></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

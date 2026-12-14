@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - CareerCompass</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧭</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Have a question or want guidance? Send us a message.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <form class="form" id="contactForm">
+        <label for="name">Your name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="topic">I need help with</label>
+        <select id="topic">
+          <option>Choosing a career</option>
+          <option>Choosing a course or college</option>
+          <option>CV and interview tips</option>
+          <option>Something else</option>
+        </select>
+
+        <label for="msg">Message</label>
+        <textarea id="msg" required></textarea>
+
+        <button class="btn" type="submit">Send message</button>
+        <div class="notice" id="formNote"></div>
+      </form>
+    </div>
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
